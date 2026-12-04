@@ -1,0 +1,10 @@
+C coursework source archive
+C 语言课程源代码
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+Explore the contact manager variants, introductory labs, and original intensive-week examples. Code was written for a legacy Visual C++ environment. Some Chinese source uses a legacy character encoding.
+
+中文
+这里汇集通讯录版本、基础上机实验和集中周参考示例。代码原用于旧版 Visual C++ 环境，部分中文源代码采用旧式字符编码。

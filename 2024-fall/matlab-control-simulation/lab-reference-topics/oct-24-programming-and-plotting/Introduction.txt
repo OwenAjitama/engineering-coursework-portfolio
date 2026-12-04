@@ -1,0 +1,10 @@
+October 24 programming and plotting
+10 月 24 日编程与绘图
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+The lab brief covers data types, MATLAB operations, functions, and two- and three-dimensional plots.
+
+中文
+上机任务涉及数据类型、MATLAB 运算、函数以及二维和三维绘图。

@@ -1,0 +1,10 @@
+Chapter 2 MATLAB scripts
+第二章 MATLAB 脚本
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+The scripts cover zero-order-hold and impulse-invariant discretization, s-to-z mapping, root locus, and Bode plots. Some examples share workspace variables. Follow the chapter code PDF for sequence.
+
+中文
+脚本涉及零阶保持和脉冲响应不变法离散化、s 到 z 平面映射、根轨迹与伯德图。部分示例共享工作区变量，可按第二章代码书的顺序执行。

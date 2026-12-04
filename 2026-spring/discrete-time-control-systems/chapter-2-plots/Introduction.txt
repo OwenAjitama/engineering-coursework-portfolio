@@ -1,0 +1,10 @@
+Chapter 2 plots
+第二章结果图
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+This set compares lines, circular contours and constant-damping loci in the s- and z-planes, and includes root-locus and frequency-response figures.
+
+中文
+这组图对比线条、圆周、等阻尼线在 s 平面和 z 平面的映射，并包含根轨迹及频率响应图。

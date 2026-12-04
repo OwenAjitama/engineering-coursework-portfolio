@@ -1,0 +1,10 @@
+C Programming
+C 语言程序设计
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+I worked on a menu-driven student contact manager using C structures, record search and sorting, and file I/O. The coursework also covers loops, arrays, functions, pointers, structures and unions, and files. Start with the contact-manager variants under c-coursework.
+
+中文
+我用 C 语言结构体设计菜单式学生通讯录，练习记录查找、排序及文件读写。基础实验涵盖循环、数组、函数、指针、结构体与共用体，以及文件操作。可先查看 c-coursework 下的通讯录版本。

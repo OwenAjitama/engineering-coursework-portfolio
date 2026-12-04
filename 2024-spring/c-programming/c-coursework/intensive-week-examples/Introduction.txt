@@ -1,0 +1,10 @@
+Intensive-week examples
+集中周参考示例
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+The original intensive-week examples cover contact and grade management. They provide comparison material for record operations and console menus.
+
+中文
+集中周原始示例包含通讯录和学生成绩管理，用于对照记录管理与控制台菜单写法。

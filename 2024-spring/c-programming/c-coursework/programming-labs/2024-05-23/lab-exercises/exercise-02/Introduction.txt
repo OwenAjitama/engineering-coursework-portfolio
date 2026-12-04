@@ -1,0 +1,10 @@
+C exercise 2
+C 语言练习 2
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+Enumerate and format numbers with a loop and condition.
+
+中文
+用循环和条件判断枚举数字并按行输出。

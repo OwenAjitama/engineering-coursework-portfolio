@@ -1,0 +1,10 @@
+Fall 2024 coursework
+2024 秋季课程设计
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+My MATLAB coursework progresses from numerical programming and plotting to control-system visualization.
+
+中文
+大二上的 MATLAB 课程从数值编程、绘图延伸到控制系统可视化。

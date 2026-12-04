@@ -1,0 +1,10 @@
+Winter Road Image Enhancement
+冰雪道路图像增强
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+In a team mathematical modeling competition project, we combined specular highlight suppression, dark-channel dehazing, multi-scale Retinex, and local contrast enhancement. The team used a continuous degradation score to adapt the pipeline and evaluated the trade-off between enhancement and structural fidelity. The paper reports using 8,245 images across three scene categories and compares entropy/CRITIC weighting with TOPSIS. This portfolio includes the project summary.
+
+中文
+在数学建模竞赛团队项目中，我们结合镜面高光抑制、暗通道去雾、多尺度 Retinex 与局部对比度增强，用连续退化分数调节增强强度，并分析增强增益与结构保真之间的关系。论文报告使用三个场景类别的 8,245 张图像，并比较熵权、CRITIC 赋权与 TOPSIS 结果。此处收录项目摘要。

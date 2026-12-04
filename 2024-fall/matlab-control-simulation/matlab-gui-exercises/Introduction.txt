@@ -1,0 +1,10 @@
+MATLAB GUI exercises
+MATLAB 界面上机程序
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+Two November 7 GUIDE examples show control-system plots in graphical interfaces.
+
+中文
+11 月 7 日的两个 GUIDE 示例借助图形界面展示控制系统曲线。

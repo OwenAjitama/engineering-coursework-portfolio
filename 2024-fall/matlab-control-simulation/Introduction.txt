@@ -1,0 +1,10 @@
+MATLAB Control-System Simulation
+MATLAB 控制系统仿真
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+I practiced matrix calculations, recursive functions and plotting, then explored transfer-function models and response visualization. The lab report includes a vending-machine exercise. Two MATLAB GUIDE examples include callbacks for response visualization.
+
+中文
+我练习了矩阵计算、递归函数与绘图，并进一步使用传递函数模型和响应可视化。实验报告包含自动售货机编程练习，两个 MATLAB GUIDE 示例包含用于响应可视化的回调。

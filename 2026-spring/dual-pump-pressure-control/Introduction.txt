@@ -1,0 +1,10 @@
+Dual-Pump Constant-Pressure Control
+双泵变频恒压供水控制
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+This motion-control project simulated a Mitsubishi PLC and GOT HMI for two variable-frequency pumps. The demonstration verified setpoint entry and start/stop linkage, plus animated pipeline and tank states, using GX Simulator2 and GT Simulator3. Pressure feedback and analog output stayed at zero in simulation. The design explains the intended hardware PID loop.
+
+中文
+运动控制课程设计模拟三菱 PLC 与 GOT 触摸屏配合的双泵变频恒压供水系统。用 GX Simulator2 与 GT Simulator3 验证了设定值输入、启停联动及管路、水箱动态状态。软件仿真中的压力反馈与模拟量输出保持为零，设计文档另说明实际硬件的 PID 闭环方案。

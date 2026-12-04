@@ -1,0 +1,10 @@
+PLC Washing Machine Control
+PLC 洗衣机控制
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+The coursework project models a washing machine cycle with PLC ladder logic. Project evidence shows a Siemens SIMATIC S7-1200 CPU 1215C, ladder blocks, timing and direction logic, and a SIMATIC HMI screen. Start with the flowchart and ladder/HMI overview. The individual team roles are unspecified in the material shown here.
+
+中文
+课程项目用 PLC 梯形图描述洗衣机工作流程。工程资料展示西门子 SIMATIC S7-1200 CPU 1215C、梯形图程序块、定时与正反转逻辑及 SIMATIC HMI 界面。建议先看流程图和梯形图与触摸屏概览。此处资料未标明组员分工。

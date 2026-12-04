@@ -1,0 +1,10 @@
+C exercise 1
+C 语言练习 1
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+Use a factorial function to sum factorials from 1 to 10.
+
+中文
+用阶乘函数累加 1 至 10 的阶乘。

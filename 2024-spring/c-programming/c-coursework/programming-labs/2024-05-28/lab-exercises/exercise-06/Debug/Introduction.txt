@@ -1,0 +1,10 @@
+Visual C++ debug output
+Visual C++ 调试输出
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+The archive used this folder for objects, debug symbols, or executables generated when building the parent exercise. Use the source in the parent folder to inspect the implementation.
+
+中文
+原归档在此保存父级项目编译生成的目标文件、调试符号或可执行文件。可从父目录的源代码查看实现。

@@ -1,0 +1,10 @@
+Spring 2026 coursework and modeling
+2026 春季课程与建模项目
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+This semester covers discrete-time control in MATLAB and dual-pump PLC/HMI simulation. It also includes a team mathematical modeling project on winter road imagery.
+
+中文
+大三下包括 MATLAB 离散控制系统分析和双泵 PLC/HMI 仿真，以及冬季道路图像增强团队数学建模项目。

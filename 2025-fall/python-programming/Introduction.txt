@@ -1,0 +1,10 @@
+Python Programming
+Python 程序设计
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+I used lists, conditions, loops and a prime-checking function to filter numeric data and classify primes. The report includes four code listings with result notes. A second lab brief covers functions and class design.
+
+中文
+我用列表、条件判断、循环及素数判断函数处理数值数据并分类素数。报告内含四段代码和结果说明，第二次上机的任务主题为函数与类设计。

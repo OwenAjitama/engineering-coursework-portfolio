@@ -1,0 +1,10 @@
+C exercise projects
+C 实验项目
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+Six small Visual C++ exercise projects accompany this session. Open an exercise folder for its task and source.
+
+中文
+本次上机包含六个小型 Visual C++ 项目。可进入各练习目录查看任务与源代码。

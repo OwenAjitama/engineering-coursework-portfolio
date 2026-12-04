@@ -1,0 +1,10 @@
+MATLAB lab reference topics
+MATLAB 上机参考主题
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+The original course slides outline lab goals for MATLAB programming, plotting and control-system analysis.
+
+中文
+原始课程幻灯片列出了 MATLAB 编程、绘图和控制系统分析的上机目标。

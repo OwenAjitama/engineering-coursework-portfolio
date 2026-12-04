@@ -1,0 +1,10 @@
+Contact manager iteration 3
+通讯录第三版
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+The third source variant accompanies the intensive-week report and demonstrates menu-based record operations and file persistence.
+
+中文
+第三个版本配套集中周报告，展示菜单式记录管理及文件保存。

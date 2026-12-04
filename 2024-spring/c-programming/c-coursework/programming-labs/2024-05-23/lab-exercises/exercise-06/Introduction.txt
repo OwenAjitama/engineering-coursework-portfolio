@@ -1,0 +1,10 @@
+C exercise 6
+C 语言练习 6
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+Read ten integers and output the sorted array.
+
+中文
+输入十个整数并输出排序后的数组。

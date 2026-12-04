@@ -1,0 +1,10 @@
+Contact manager reference
+通讯录参考程序
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+The reference program illustrates a menu-based contact manager with record operations and persistence.
+
+中文
+该参考程序展示菜单驱动的通讯录，包含记录操作和文件保存。

@@ -1,0 +1,10 @@
+Lab screenshots
+上机截图
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+This folder in the course archive contains screenshots recording sample console runs from the May 23 lab.
+
+中文
+原课程归档的本目录存放 5 月 23 日上机程序的控制台运行截图。

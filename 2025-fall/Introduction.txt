@@ -1,0 +1,10 @@
+Fall 2025 coursework
+2025 秋季课程设计
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+This semester covers Python programming labs and a PLC/HMI washing machine control project.
+
+中文
+大三上包括 Python 程序设计实验和 PLC/HMI 洗衣机控制课程项目。

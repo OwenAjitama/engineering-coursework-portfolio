@@ -1,0 +1,10 @@
+Engineering Coursework Portfolio
+工程课程设计作品集
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+Owen Junwei Wen’s undergraduate automation coursework and a team mathematical modeling project. The project index in README.md links to course introductions and selected original or privacy-edited materials.
+
+中文
+这里汇集 Owen Junwei Wen 的自动化本科课程设计与一项团队数学建模项目。README.md 提供课程入口、双语介绍及精选原件或隐私处理副本。

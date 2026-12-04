@@ -1,0 +1,10 @@
+Extended contact manager
+通讯录扩展版
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+Variants add lookups by name and telephone alongside record editing, sorting, saving and loading.
+
+中文
+多个版本在记录编辑、排序及文件读写之外扩展了姓名和电话查询。

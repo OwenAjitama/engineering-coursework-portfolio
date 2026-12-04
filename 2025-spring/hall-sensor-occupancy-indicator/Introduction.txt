@@ -1,0 +1,10 @@
+Hall-Sensor Occupancy Indicator
+霍尔传感器占用状态指示
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+I modeled a train restroom occupancy indicator in NI Multisim. The comparator drives an NMOS and red/green LEDs. In the two simulated lock states, the red LED indicates locked and the green LED indicates unlocked. The results PDF is a publication copy with the cover identifiers removed.
+
+中文
+我用 NI Multisim 模拟列车卫生间占用状态指示。比较器驱动 NMOS 与红绿 LED，两个仿真工况分别显示反锁时亮红灯、解锁时亮绿灯。结果 PDF 为删除首页身份信息的发布副本。

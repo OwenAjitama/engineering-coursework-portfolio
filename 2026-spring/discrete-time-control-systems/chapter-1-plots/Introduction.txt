@@ -1,0 +1,10 @@
+Chapter 1 plots
+第一章结果图
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+The plots document pole-zero and discrete response examples, including impulse and step responses. The combined PDF groups the individual figures.
+
+中文
+图件展示零极点和离散响应示例，包括脉冲和阶跃响应。合订 PDF 汇总各单图。

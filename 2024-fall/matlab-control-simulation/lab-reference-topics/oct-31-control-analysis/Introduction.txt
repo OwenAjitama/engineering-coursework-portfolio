@@ -1,0 +1,10 @@
+October 31 control analysis
+10 月 31 日控制系统分析
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+The lab brief covers model representation and conversion, stability, tracking accuracy, and interface-based display.
+
+中文
+上机任务涉及模型表示与转换、稳定性、跟踪精度以及界面化展示。

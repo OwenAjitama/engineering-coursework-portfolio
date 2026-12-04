@@ -1,0 +1,10 @@
+Transfer function GUI
+传递函数界面
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+untitled2.m reads numerator and denominator coefficients and displays Bode and step response plots in the GUIDE interface.
+
+中文
+untitled2.m 从 GUIDE 界面读取分子、分母系数，并显示伯德图及阶跃响应。

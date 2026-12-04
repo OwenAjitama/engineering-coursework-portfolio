@@ -1,0 +1,10 @@
+C exercise 3
+C 语言练习 3
+
+Portfolio / 作品集 — Owen Junwei Wen
+
+English
+Accumulate a numerical sum using an iterative calculation.
+
+中文
+用迭代计算累加数值。
